@@ -1,0 +1,88 @@
+﻿{
+    "schema_version":  "1.0.0",
+    "generated_at":  "2026-03-26T18:30:03.7578105Z",
+    "source":  {
+                   "toolkit":  "context-handoff",
+                   "shell":  "powershell",
+                   "machine":  "HYH",
+                   "user":  "huyihang2022",
+                   "project_root":  "D:\\桌面\\exercise\\demo3"
+               },
+    "task":  {
+                 "title":  "Smoke test handoff export",
+                 "summary":  "Verify the export script can generate handoff artifacts."
+             },
+    "conversation":  {
+                         "summary":  "Use a minimal payload for smoke testing."
+                     },
+    "workspace":  {
+                      "important_files":  [
+                                              {
+                                                  "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\scripts\\export-context.ps1",
+                                                  "relative_path":  "context-handoff/scripts/export-context.ps1",
+                                                  "note":  "Writes the handoff bundle",
+                                                  "exists":  true
+                                              }
+                                          ],
+                      "workspace_tree":  [
+                                             {
+                                                 "relative_path":  "context-handoff/agents/openai.yaml",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\agents\\openai.yaml",
+                                                 "size":  236
+                                             },
+                                             {
+                                                 "relative_path":  "context-handoff/references/schema.md",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\references\\schema.md",
+                                                 "size":  2204
+                                             },
+                                             {
+                                                 "relative_path":  "context-handoff/scripts/context-handoff.lib.ps1",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\scripts\\context-handoff.lib.ps1",
+                                                 "size":  9479
+                                             },
+                                             {
+                                                 "relative_path":  "context-handoff/scripts/export-context.ps1",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\scripts\\export-context.ps1",
+                                                 "size":  3391
+                                             },
+                                             {
+                                                 "relative_path":  "context-handoff/scripts/import-context.ps1",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\scripts\\import-context.ps1",
+                                                 "size":  1972
+                                             },
+                                             {
+                                                 "relative_path":  "context-handoff/SKILL.md",
+                                                 "path":  "D:\\桌面\\exercise\\demo3\\context-handoff\\SKILL.md",
+                                                 "size":  3539
+                                             }
+                                         ],
+                      "git":  {
+                                  "available":  false,
+                                  "repository":  false,
+                                  "reason":  "git executable not available"
+                              }
+                  },
+    "state":  {
+                  "completed":  [
+                                    "Created toolkit files"
+                                ],
+                  "decisions":  [
+                                    "Scripts write JSON plus Markdown"
+                                ],
+                  "known_issues":  [
+                                       "No direct hidden thread export"
+                                   ],
+                  "assumptions":  [
+                                      "PowerShell is available"
+                                  ],
+                  "next_steps":  [
+                                     "Run the import script"
+                                 ]
+              },
+    "attachments":  {
+                        "handoff_json":  "D:\\桌面\\exercise\\demo3\\handoff\\handoff.json",
+                        "handoff_markdown":  "D:\\桌面\\exercise\\demo3\\handoff\\HANDOFF.md",
+                        "import_prompt":  "D:\\桌面\\exercise\\demo3\\handoff\\IMPORT_PROMPT.md",
+                        "transcript_path":  ""
+                    }
+}

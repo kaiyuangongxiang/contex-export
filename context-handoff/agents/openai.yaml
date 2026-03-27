@@ -1,0 +1,3 @@
+display_name: Context Handoff
+short_description: Export and import portable Codex task context as JSON and Markdown.
+default_prompt: Export the current Codex task into handoff files or import an existing handoff before continuing work.
